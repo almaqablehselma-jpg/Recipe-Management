@@ -14,7 +14,7 @@ function About() {
      <h2>Our Team</h2>
       <ul>
         <li>Haneen Salah Abdullah Hawamdeh</li>
-        <li>Haneen Salah Abdullah Hawamdeh</li>
+        <li>Salma Maan Ali Almaqableh</li>
         <li>Dina Akram Abdelkarim Masharqa</li>
         </ul>
     </main>
