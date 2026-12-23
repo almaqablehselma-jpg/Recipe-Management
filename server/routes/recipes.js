@@ -1,7 +1,7 @@
 
 const express = require('express');
 const mongoose = require('mongoose');
-const Recipe = require('../models/Recipe');
+const Recipe = require('../models/recipe');
 
 const router = express.Router();
 
@@ -55,6 +55,9 @@ router.post('/', async (req, res) => {
 // PUT: تعديل وصفة
 router.put('/:id', async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+  return res.status(400).json({ message: 'Invalid recipe ID' });
+}
     if (!req.user) {
       return res.status(401).json({ message: 'Please login first' });
     }
@@ -68,16 +71,18 @@ router.put('/:id', async (req, res) => {
     if (recipe.owner.toString() !== req.user._id.toString()) {
       return res.status(403).json({ message: 'Not authorized' });
     }
-
-    const allowedFields = [
-      'title',
-      'description',
-      'ingredients',
-      'instructions',
-      'image',
-      'category',
-    ];
-
+const allowedFields = [
+  'title',
+  'category',
+  'prepTime',
+  'difficulty',
+  'servings',
+  'description',
+  'emoji',
+  'ingredients',
+  'instructions',
+];
+    
     allowedFields.forEach((field) => {
       if (req.body[field] !== undefined) {
         recipe[field] = req.body[field];
@@ -94,6 +99,9 @@ router.put('/:id', async (req, res) => {
 // DELETE: حذف وصفة
 router.delete('/:id', async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+  return res.status(400).json({ message: 'Invalid recipe ID' });
+}
     if (!req.user) {
       return res.status(401).json({ message: 'Please login first' });
     }
@@ -116,3 +124,4 @@ router.delete('/:id', async (req, res) => {
 });
 
 module.exports = router;
+
