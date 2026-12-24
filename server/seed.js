@@ -192,3 +192,13 @@ async function seedRecipes(ownerId) {
 
 // We will run this after the real account owner ID is available.
 module.exports = seedRecipes;
+if (require.main === module) {
+  const ownerId = process.argv[2];
+
+  if (!ownerId) {
+    console.log('Please provide a valid owner ID.');
+    process.exit(1);
+  }
+
+  seedRecipes(ownerId);
+}
