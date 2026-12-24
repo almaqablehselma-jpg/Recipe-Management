@@ -3,6 +3,7 @@
 Tool used by all members: Claude (Anthropic).
 
 ## Haneen
+- Also: help with authentication, merging it into the server and fixing the database connection. Affected: server/server.js, server/routes/auth.js, server/models/User.js, server/package.json.
 - Purpose: help writing search/sort and deploying on Render.
 - Affected: src/pages/HomePage.jsx, Render deployment setup.
 
