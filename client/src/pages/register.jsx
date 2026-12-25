@@ -1,5 +1,4 @@
 
-
 import { useState } from "react";
 
 function Register() {
@@ -76,4 +75,3 @@ function Register() {
 }
 
 export default Register;
-
