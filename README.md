@@ -38,6 +38,7 @@ SESSION_SECRET=your_long_random_secret
 CLIENT_URL=your_frontend_url
 NODE_ENV=production
 
+```
 5. Run the backend:
 
 ```bash
