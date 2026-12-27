@@ -62,7 +62,7 @@ The backend API runs on the configured port.
 - GET `/api/auth/me`
 
 ## Deployed Site
-http://recipe-management-f9be.onrender.com/
+https://recipe-management-f9be.onrender.com/
 
 ## Team
 - Haneen: Authentication and API deployment.
