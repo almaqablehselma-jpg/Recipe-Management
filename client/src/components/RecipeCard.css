@@ -57,3 +57,46 @@
   color: #637564;
   font-size: 0.8rem;
 }
+
+
+.recipe-card__actions {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 18px;
+
+}
+
+.recipe-card__actions button {
+
+  padding: 9px 16px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #eaf1e7;
+
+  color: #355b43;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+.recipe-card__actions button:hover {
+
+  opacity: 0.8;
+
+}
+
+.recipe-card__actions .recipe-card__delete {
+
+  background: #fff0ee;
+
+  color: #a12b20;
+
+}
