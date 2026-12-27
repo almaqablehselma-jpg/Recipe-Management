@@ -36,3 +36,167 @@
     font-size: 15px;
   }
 }
+
+.recipe-toolbar {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+
+}
+
+.recipe-primary-button,
+
+.recipe-secondary-button,
+
+.navbar-logout {
+
+  padding: 10px 18px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #355b43;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+.recipe-secondary-button {
+
+  background: #778477;
+
+}
+
+.navbar-logout {
+
+  background: #b84040;
+
+}
+
+.navbar-user {
+
+  color: #355b43;
+
+  background: #edf3e9;
+
+  padding: 8px 12px;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+}
+
+.recipe-modal-backdrop {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 15px;
+
+  z-index: 9999;
+
+}
+
+.recipe-modal {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  width: 100%;
+
+  max-width: 520px;
+
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  box-sizing: border-box;
+
+  text-align: left;
+
+}
+
+.recipe-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+.recipe-form label {
+
+  display: block;
+
+  font-weight: bold;
+
+}
+
+.recipe-form input,
+
+.recipe-form select,
+
+.recipe-form textarea {
+
+  width: 100%;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  font-size: 16px;
+
+}
+
+.recipe-form__actions {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  justify-content: center;
+
+}
+
+.home-page .recipe-status--error {
+
+  color: #b84040;
+
+  font-weight: bold;
+
+}
