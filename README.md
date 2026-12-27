@@ -34,7 +34,9 @@ A responsive React single-page application for browsing recipes. Users can searc
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
-```
+SESSION_SECRET=your_long_random_secret
+CLIENT_URL=your_frontend_url
+NODE_ENV=production
 
 5. Run the backend:
 
@@ -63,6 +65,8 @@ The backend API runs on the configured port.
 
 ## Deployed Site
 https://recipe-management-f9be.onrender.com/
+## Deployed API
+https://recipe-house-api.onrender.com
 
 ## Team
 - Haneen: Authentication and API deployment.
